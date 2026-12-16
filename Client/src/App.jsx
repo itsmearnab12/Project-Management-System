@@ -1,10 +1,9 @@
+import Auth from "./pages/Auth"
 
 function App() {
 
   return (
-    <>
-      Welcome to Planova
-    </>
+    <Auth />
   )
 }
 
